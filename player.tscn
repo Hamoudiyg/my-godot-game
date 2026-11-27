@@ -4,10 +4,15 @@
 [ext_resource type="Script" uid="uid://cjwofuw7mcl1w" path="res://player_camera.gd" id="2_i3pqv"]
 [ext_resource type="Script" uid="uid://bbtunu311rkkm" path="res://player_effects.gd" id="3_i3pqv"]
 
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_i3pqv"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_i3pqv"]
+
 [node name="Player" type="CharacterBody3D" unique_id=1626053254]
 script = ExtResource("1_onrkg")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1294946325]
+shape = SubResource("CapsuleShape3D_i3pqv")
 
 [node name="CameraPivot" type="Node3D" parent="." unique_id=234583872]
 script = ExtResource("2_i3pqv")
@@ -17,6 +22,7 @@ script = ExtResource("2_i3pqv")
 [node name="Flashlight" type="SpotLight3D" parent="CameraPivot/Camera3D" unique_id=135889320]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="CameraPivot/Camera3D" unique_id=773304701]
+mesh = SubResource("CapsuleMesh_i3pqv")
 
 [node name="EffectsController" type="Node" parent="." unique_id=1072505109]
 script = ExtResource("3_i3pqv")
