@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bb6xabgr8wj88"]
+
+[node name="Player" type="CharacterBody3D" unique_id=1626053254]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1294946325]
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=234583872]
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=528936160]
+
+[node name="SpotLight3D" type="SpotLight3D" parent="CameraPivot/Camera3D" unique_id=135889320]
