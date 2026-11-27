@@ -1,11 +1,24 @@
 [gd_scene format=3 uid="uid://bb6xabgr8wj88"]
 
+[ext_resource type="Script" uid="uid://eyl61mis1jdr" path="res://player_movement.gd" id="1_onrkg"]
+[ext_resource type="Script" uid="uid://cjwofuw7mcl1w" path="res://player_camera.gd" id="2_i3pqv"]
+[ext_resource type="Script" uid="uid://bbtunu311rkkm" path="res://player_effects.gd" id="3_i3pqv"]
+
 [node name="Player" type="CharacterBody3D" unique_id=1626053254]
+script = ExtResource("1_onrkg")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1294946325]
 
 [node name="CameraPivot" type="Node3D" parent="." unique_id=234583872]
+script = ExtResource("2_i3pqv")
 
 [node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=528936160]
 
-[node name="SpotLight3D" type="SpotLight3D" parent="CameraPivot/Camera3D" unique_id=135889320]
+[node name="Flashlight" type="SpotLight3D" parent="CameraPivot/Camera3D" unique_id=135889320]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CameraPivot/Camera3D" unique_id=773304701]
+
+[node name="EffectsController" type="Node" parent="." unique_id=1072505109]
+script = ExtResource("3_i3pqv")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=746410054]
