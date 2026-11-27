@@ -18,6 +18,7 @@ shape = SubResource("CapsuleShape3D_i3pqv")
 script = ExtResource("2_i3pqv")
 
 [node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=528936160]
+current = true
 
 [node name="Flashlight" type="SpotLight3D" parent="CameraPivot/Camera3D" unique_id=135889320]
 

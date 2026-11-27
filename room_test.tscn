@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://bnlegg5ayw53v"]
 
+[ext_resource type="PackedScene" uid="uid://bb6xabgr8wj88" path="res://player.tscn" id="1_jm6y3"]
+
 [sub_resource type="BoxMesh" id="BoxMesh_1vivr"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8vrlf"]
@@ -9,8 +11,10 @@
 [node name="room_test" type="Node3D" unique_id=540519937]
 
 [node name="Floor" type="StaticBody3D" parent="." unique_id=2051892259]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.18103933)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Floor" unique_id=191266575]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.32935905)
 mesh = SubResource("BoxMesh_1vivr")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=291638850]
@@ -22,3 +26,6 @@ shape = SubResource("BoxShape3D_8vrlf")
 environment = SubResource("Environment_7jyaa")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=280783177]
+
+[node name="Player" parent="." unique_id=1626053254 instance=ExtResource("1_jm6y3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5482764, 0)

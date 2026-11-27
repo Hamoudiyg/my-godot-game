@@ -1,4 +1,4 @@
-extends Node3D
+extends Node
 
 @export var vignette_shader_rect: ColorRect
 @export var walk_step_interval: float = 0.5
